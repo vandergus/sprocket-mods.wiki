@@ -1,5 +1,23 @@
 # How the mod works
 
+Many auto-advancing cameras use an electro-mechanical sprocket counter to control the film advance. The device consists of two main components, a rotating gear with metal spring fingers or sweepers and a PCB with a circular pattern of contacts. The gear connects to the sprocket in the film chamber of the camera. As film is pulled over the sprocket by the motor advance, the sweepers spin on the small PCB switching the connection from open to closed and vice versa. After a certain number of pulses have been recorded, indicating a complete frame advance, the camera turns off the motor and the cycle is complete.
+
+### Example Mod: Pentax MZ-3
+
+Here's the mod in action on a Pentax MZ-3. The first two pictures show the entire sprocket counting mechanism along with the isolated contact PCB. Notice the "spokes" on the PCB. When the spring fingers pass over a spoke, they create a connection between the two halves of the contact, grounding a pin on the microcontroller. 
+
+This plot shows the motor voltage and the contact signal during an exposure cycle. First, the motor is turned on. Next, film start to move and the rotary contact spins. After 8 pulses, the motor is turned off and the film advance is stopped.
+
+<img src="https://github.com/vandergus/sprocket-mods/blob/main/assets/images/Pentax%20MZ-3%20Full%20Advance%20Oscilloscope%20Data.png"
+  alt="Pentax MZ-3 Oscilloscope Data"
+  width="800"> 
+
+The modded PCB has three additional spokes, which doubles the rate of the pulses. Since the pulses occur more frequently, the camera will reach 8 pulses sooner and, in this case, stop advancing the film after just 4 sprockets have passed. In other words, it creates a half-frame film advance.
+
+<img src="https://github.com/vandergus/sprocket-mods/blob/main/assets/images/Pentax%20MZ-3%20Half%20Advance%20Oscilloscope%20Data.png"
+  alt="Pentax MZ-3 Oscilloscope Data"
+  width="800"> 
+
 # What cameras can be converted
 
 Fully mechanical cameras use a series of gears connected between the advance lever and the sprocket to pull film from the cannister. The amount of film pulled is determined by the nature of the gearing. One full actuation of the lever (sometimes two) will yield a full advance. Changing the length of the advance usually means changing the physical gearing in the system. Not a simple task.
