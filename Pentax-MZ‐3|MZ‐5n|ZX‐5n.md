@@ -1,5 +1,5 @@
 # Camera overview
 
-# How to mod
+# Mod instructions
 
 # Using a converted camera
