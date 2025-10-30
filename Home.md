@@ -37,6 +37,23 @@ The opening in the film chamber needs to be reduced to expose a smaller area of 
 Cut the material to the necessary dimensions and attach with contact cement. Contact cement creates a sturdy bond but it can be removed with a mild solvent if the mask needs to be adjusted or taken out. 7.5 mil thick sheets should sit below the surface of the rails allowing the film to pass over top without interference. Use calipers or a spacer block to ensure the width of the opening is correct. Also check that the new opening is centered in the original frame.
 <br clear="left"/>
 
+### Viewfinder indications
+
+Lastly, the viewfinder needs to be modified to indicate the new field of view. There are two main options and the best one depends on the the metering modes of the camera as well as user's personal preferences.
+
+The first option is to mask the viewfinder in a manner similar to the film chamber. Cut a piece of the mylar sheet and place it above or below the focusing screen (whichever leaves focusing unaffected). This creates a central area the size of the new format with pure black areas on either side. Some users prefer seeing only the final frame without extra information in the viewfinder. The main drawback of this strategy is its effect on evaluative metering. Since the metering cell measures the light on the focusing screen, it sees the large black areas on either side. It interprets this as part of the scene and calculates an exposure much higher than what the real scene calls for. Fortunately, center weighted and spot metering modes are not affected by the masked areas. If your camera has these modes available, a viewfinder mask is a good solution.
+
+The second option is to create markings on the focusing screen indicating the new field of view. For example, two lines can be scribed onto the matte side of the screen that appear as faint lines in the viewfinder. The main downside is that the markings can be harder to see in busy scenes and the user has to think more about what is in the frame and what isn't. But for cameras with limited metering modes, it's a good solution as the markings will not affect the accuracy of the meter readings.
+
+<img
+  src="https://github.com/vandergus/sprocket-mods/blob/main/assets/images/Viewfinder%20with%20mask.jpg"
+  alt="Pentax Z-1 sprocket counter"
+  width="400"> 
+<img
+  src="https://github.com/vandergus/sprocket-mods/blob/main/assets/images/Viewfinder%20with%20lines.jpg"
+  alt="Pentax Z-1 sprocket counter"
+  width="400">  
+
 # What cameras can be converted
 
 Fully mechanical cameras use a series of gears connected between the advance lever and the sprocket to pull film from the cannister. The amount of film pulled is determined by the nature of the gearing. One full actuation of the lever (sometimes two) will yield a full advance. Changing the length of the advance usually means changing the physical gearing in the system. Not a simple task.
