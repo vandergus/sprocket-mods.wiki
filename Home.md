@@ -28,7 +28,7 @@ Depending on the specific design of a camera's sprocket counter, and what image 
 
 <img
   src="https://github.com/vandergus/sprocket-mods/blob/main//assets/images/Film%20chamber%20mask.jpg"
-  alt="Pentax Z-1 sprocket counter"
+  alt="Film chamber mask"
   width="400"
   align="right">  
   
@@ -47,11 +47,11 @@ The second option is to create markings on the focusing screen indicating the ne
 
 <img
   src="https://github.com/vandergus/sprocket-mods/blob/main/assets/images/Viewfinder%20with%20mask.jpg"
-  alt="Pentax Z-1 sprocket counter"
+  alt="Viewfinder with mask"
   width="400"> 
 <img
   src="https://github.com/vandergus/sprocket-mods/blob/main/assets/images/Viewfinder%20with%20lines.jpg"
-  alt="Pentax Z-1 sprocket counter"
+  alt="Viewfinder with scribed lines"
   width="400">  
 
 # What cameras can be converted
