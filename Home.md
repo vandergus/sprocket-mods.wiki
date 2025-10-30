@@ -2,7 +2,7 @@
 
 Many auto-advancing cameras use an electro-mechanical sprocket counter to control the film advance. The device consists of two main components, a rotating gear with metal spring fingers or sweepers and a PCB with a circular pattern of contacts. The gear connects to the sprocket in the film chamber of the camera. As film is pulled over the sprocket by the motor advance, the sweepers spin on the small PCB switching the connection from open to closed and vice versa. After a certain number of pulses have been recorded, indicating a complete frame advance, the camera turns off the motor and the cycle is complete.
 
-### Example Mod: Pentax MZ-3
+### Example Mod
 
 Here's the mod in action on a Pentax MZ-3. The first two pictures show the entire sprocket counting mechanism along with the isolated contact PCB. Notice the "spokes" on the PCB. When the spring fingers pass over a spoke, they create a connection between the two halves of the contact, grounding a pin on the microcontroller. 
 
@@ -17,6 +17,12 @@ The modded PCB has three additional spokes, which doubles the rate of the pulses
 <img src="https://github.com/vandergus/sprocket-mods/blob/main/assets/images/Pentax%20MZ-3%20Half%20Advance%20Oscilloscope%20Data.png"
   alt="Pentax MZ-3 Oscilloscope Data"
   width="800"> 
+
+### Film advance length
+
+When determining the new film advance for a camera, it's important to consider not just the target image size but also the spacing between frames. For full frame, the film advance is often defined as being 8 sprocket holes long. This works out to a 38 mm length of film, which accommodates a 36 mm wide image with 2 mm spacing between frames. A half-frame film advance is 4 sprockets long, or 19 mm. Some cameras use a "true" half-frame image size of 18 mm but have to sacrifice frame spacing. Others use an image size of 17 mm and keep 2 mm in-between (e.g. the Pentax 17). Most of the instructions presented here recommend a 17 mm image size and staying as close as possible to a 2 mm frame spacing, but it's not the only way to do things. 
+
+Depending on the specific design of a camera's sprocket counter, and what image size is being created, the choice of film advance can involve a lot of compromise. For example, when converting a Pentax PZ-1p to shoot square format the best film advance length you can get is [25.3 mm](https://github.com/vandergus/sprocket-mods/wiki/Pentax-Z%E2%80%901p-%7C-PZ%E2%80%901p#frame-advance-options). But that's pretty close to the ideal length with 24 mm for the image and 1.3 mm frame spacing. On the other hand, if you tried to convert an MZ-3 to shoot squares, the closest you can get is [28.5 mm](https://github.com/vandergus/sprocket-mods/wiki/Pentax-MZ%E2%80%903-%7C-MZ%E2%80%905n-%7C-ZX%E2%80%905n#frame-advance-options), which leaves a lot of wasted film between frames. 
 
 # What cameras can be converted
 
