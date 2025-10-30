@@ -44,6 +44,7 @@ The following table lists cameras that meet these criteria. Some conversions hav
 
 | Manufacturer | Model | PCB Files | Tested | Metering Modes | Focusing Screen | Alt Formats | Difficulty |
 |---|---|:---:|:---:|---|:---:|:---:|:---:|
+| Canon| EOS 620<br>EOS 650 | No | No | Evaluative<br>Spot | Removable |  |  |
 | Canon| EOS Rebel<br>EOS 1000 | No | No | Evaluative<br>Center<br>Spot | Fixed | Half | Hard |
 | Nikon | N60<br>F60 | No | No | Evaluative<br>Center |  |  |  |
 | Pentax | MZ-3<br>MZ-5n<br>ZX-5n | Yes | Yes | Evaluative<br>Center<br>Spot | Removable | Half | Easy |
