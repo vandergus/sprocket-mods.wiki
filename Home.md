@@ -60,7 +60,7 @@ Fully mechanical cameras use a series of gears connected between the advance lev
 
 Early auto-advancing cameras used similar systems but simply replaced the advance lever with a motor. The motor is still geared directly to the sprocket, which means it won't spin freely if you try to rotate it with your finger. These cameras don't typically use the rotary sprocket counters and aren't eligible for sprocket-mods.
 
-The next generation of cameras, most common in the 1990's, are where rotary sprocket counters became popular. Many models across all the major brands used similar mechanisms. Check out the camera page for a full list of currently available mods as well as potentially eligible cameras from this era.
+The next generation of cameras, most common in the late 80s and 90s, are where rotary sprocket counters became popular. Many models across all the major brands used similar mechanisms. See the table below for a list of cameras from this era.
 
 Eventually, the latest model film cameras moved away from electro-mechanical sprocket counters in favor of optical counters. They use an IR LED and a sensor in place of the sprocket. As the film travels, they detect the openings in the film base and measure how much has passed by. Cameras from this era won't have any sprockets at all in the film chamber.
 
