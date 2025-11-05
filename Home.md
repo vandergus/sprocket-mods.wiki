@@ -54,6 +54,19 @@ The second option is to create markings on the focusing screen indicating the ne
   alt="Viewfinder with scribed lines"
   width="400">  
 
+### Testing the film advance
+
+You can test if the modified film advance is working correctly before shooting a roll of film. Take a dead roll and load it in the camera. Put the camera in bulb mode and fire the shutter. While the mirror is up, use a pen or marker to mark the right and left edges of the frame. Repeat for several frames then rewind and unload the film. Pop the film door early to leave the leader out on the roll. Pull out the film and inspect the markings. They should represent where the exposed images will fall on the film.
+
+<img
+  src="https://github.com/vandergus/sprocket-mods/blob/main/assets/images/Frame%20advance%20marking.jpg"
+  alt="Viewfinder with scribed lines"
+  height="225">
+<img
+  src="https://github.com/vandergus/sprocket-mods/blob/main/assets/images/Frame%20advance%20test%20roll.jpg"
+  alt="Viewfinder with scribed lines"
+  height="225"> 
+
 # What cameras can be converted
 
 Fully mechanical cameras use a series of gears connected between the advance lever and the sprocket to pull film from the cannister. The amount of film pulled is determined by the nature of the gearing. One full actuation of the lever (sometimes two) will yield a full advance. Changing the length of the advance usually means changing the physical gearing in the system. Not a simple task.
