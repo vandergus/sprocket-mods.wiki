@@ -88,12 +88,12 @@ The following table lists cameras that meet these criteria. Some conversions hav
 | Manufacturer | Model | PCB Files | Tested | Metering Modes | Focusing Screen | Alt Formats | Difficulty |
 |---|---|:---:|:---:|---|:---:|:---:|:---:|
 | Canon| EOS 620<br>EOS 650 | No | No | Evaluative<br>Spot | Removable |  |  |
-| Canon| EOS Rebel<br>EOS 1000 | No | No | Evaluative<br>Center<br>Spot | Fixed | Half | Hard |
+| Canon| [EOS Rebel<br>EOS 1000](https://github.com/vandergus/sprocket-mods/wiki/Canon-EOS-Rebel-%7C-EOS-1000) | No | No | Evaluative<br>Center<br>Spot | Fixed | Half | Hard |
 | Minolta | Maxxum 3000i<br>Dynax 3000i<br>Alpha 3700i | No | No | Evaluative<br>Center | Removable |  | Medium |
 | Nikon | N60<br>F60 | No | No | Evaluative<br>Center |  |  |  |
-| Pentax | MZ-3<br>MZ-5n<br>ZX-5n | Yes | Yes | Evaluative<br>Center<br>Spot | Removable | Half | Easy |
+| Pentax | [MZ-3<br>MZ-5n<br>ZX-5n](https://github.com/vandergus/sprocket-mods/wiki/Pentax-MZ%E2%80%903-%7C-MZ%E2%80%905n-%7C-ZX%E2%80%905n) | Yes | Yes | Evaluative<br>Center<br>Spot | Removable | Half | Easy |
 | Pentax | MZ-6<br>ZX-L | Yes | Yes | Evaluative<br>Spot | Removable | Half | Easy |
-| Pentax | Z-1p<br>PZ-1p | Yes | No | Evaluative<br>Center<br>Spot | Removable | Half<br>Square | Easy |
+| Pentax | [Z-1p<br>PZ-1p](https://github.com/vandergus/sprocket-mods/wiki/Pentax-Z%E2%80%901p-%7C-PZ%E2%80%901p) | Yes | No | Evaluative<br>Center<br>Spot | Removable | Half<br>Square | Easy |
 
 # How to choose a camera
 
