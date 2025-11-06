@@ -1,0 +1,30 @@
+| Manufacturer | Model | PCB Files | Tested | Metering Modes | Focusing Screen | Alt Formats | Difficulty |
+|---|---|:---:|:---:|---|:---:|:---:|:---:|
+| Pentax | MZ-6<br>ZX-L | Yes | Yes | Evaluative<br>Spot | Removable | Half | Easy |
+
+# Camera overview
+
+The Pentax MZ-6 and ZX-L are the same camera with different regional names. They are compact autofocus cameras from the late 1990's, but not entry level by any means. They're packed with advanced features like double exposure, built-in flash, exposure bracketing, and customizable user functions. 
+
+Maybe the biggest draw of the MZ-6 as a half-frame camera is the huge number of available lenses. It can use nearly any K-mount lens, including old manual focus lenses, film era AF lenses, as well as lenses made for modern digital SLRs. There are many compact primes designed for the smaller DSLR sensor size that are right at home on a half-frame camera. And unlike the MZ-3, the MZ-6 has on-body aperture controls, meaning it can fully utilize newer digital era lenses. It can shoot in aperture priority without an aperture ring on the lens. Unfortunately, the metering modes on the camera are somewhat limited. It has the same reliable evaluative metering as other Pentax cameras but no center-weighted mode, and spot metering is only available through the exposure lock feature. Without good alternative metering modes, viewfinder masking is not recommended and more subtle field of view indications should be used to mark the half-frame area.
+
+The biggest downside of the MZ-6 (and most other MZ cameras) is its baseline reliability. There is a plastic gear in the mirror mechanism that is particularly prone to failure and usually needs replacing, preferably with an upgraded brass version. That means the conversion process usually includes a more lengthy camera dissection to fix the broken gear in addition to the sprocket counter mod.
+
+Aside from that, the camera is quite easy to convert. The sprocket counter is located on the bottom of the camera. Some disassembly is required to reach it but there is very little soldering involved, just the two wires that run to the counter PCB. The focusing screen is user changeable, which makes viewfinder modification very simple.  
+
+# Frame advance options
+
+The PCB file provided in this repository creates a half-frame film advance but there are other options. The table shows additional film advance lengths that can be created with various numbers of contacts.
+
+| PCB Contacts | Contact Rotation | Sprockets per Advance | Length of Advance | Frames per Roll |
+| :---: | :---: | :---: | :---: | :---: |
+| 3 (stock) | 480° | 8.0 | 38.0 mm | 36 |
+| 4 | 360° | 6.0 | 28.5 mm | 48 |
+| 5 | 288° | 4.8 | 22.8 mm | 60 |
+| 6 | 240° | 4.0 | 19.0 mm | 72 |
+
+# Mod instructions
+
+# Using a converted camera
+
+# Recommended Lenses
