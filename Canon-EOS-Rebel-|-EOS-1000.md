@@ -8,11 +8,11 @@ The Canon EOS Rebel is one of the smallest cameras from the EOS line, making it 
 
 <img
   src="https://github.com/vandergus/sprocket-mods/blob/main/assets/Canon%20Eos%20Rebel/images/Canon%20Rebel%20Sprocket%20Counter%20Location.jpg"
-  alt="Film chamber mask"
+  alt="Sprocket counter location"
   width="400"> 
 <img
   src="https://github.com/vandergus/sprocket-mods/blob/main/assets/Canon%20Eos%20Rebel/images/Canon%20Rebel%20Sprocket%20Counter%20PCB.jpg"
-  alt="Film chamber mask"
+  alt="Sprocket counter PCB"
   width="400"> 
 
 The sprocket counter is located on the top side of the camera, underneath the LCD panel. Accessing it requires a bit of disassembly and unsoldering. In addition to that, the focusing screen is not removable through the mirror box. It requires further removal of the main flex PCB and disassembly of the prism viewfinder. Altogether, it is not the easiest camera to convert, but can still be managed if you are comfortable soldering flex PCBs.
