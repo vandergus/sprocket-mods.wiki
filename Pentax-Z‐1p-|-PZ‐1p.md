@@ -1,6 +1,6 @@
 | Manufacturer | Model | PCB Files | Tested | Metering Modes | Focusing Screen | Alt Formats | Difficulty |
 |---|---|:---:|:---:|---|:---:|:---:|:---:|
-| Pentax | Z-1p<br>PZ-1p | Yes | Yes | Evaluative<br>Center<br>Spot | Removable | Half<br>Square | Easy |
+| Pentax | [Z-1p<br>PZ-1p](Pentax-Z%E2%80%901p-%7C-PZ%E2%80%901p) | [Yes](../tree/main/assets/Pentax%20Z-1) | No | Evaluative<br>Center<br>Spot | Removable | Half<br>Square | Easy |
 
 # Camera overview
 
