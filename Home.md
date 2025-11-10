@@ -83,7 +83,7 @@ With this understanding, the following criteria can be used to identify cameras 
 2. Has a sprocket in the film chamber
 3. The sprocket is free spinning
 
-The following table lists cameras that meet these criteria. Some conversions have been fully developed and tested while others are only speculative. See the individual camera pages for more details about converting specific models.
+The following table lists cameras that meet these criteria. Some conversions have been fully developed and tested while others are only speculative. See the individual camera pages for more details about converting specific models. If you think a particular camera model is missing from the table, check out this [discussion thread](../discussions/2) to recommend new additions.
 
 | Manufacturer | Model | PCB Files | Tested | Metering Modes | Focusing Screen | Alt Formats | Difficulty |
 |---|---|:---:|:---:|---|:---:|:---:|:---:|
