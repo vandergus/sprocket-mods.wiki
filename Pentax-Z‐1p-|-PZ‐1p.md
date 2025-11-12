@@ -31,3 +31,12 @@ The PCB files provided in this repository can create a half-frame and a square-f
 # Using a converted camera
 
 # Recommended lenses
+
+While pretty much all DA lenses (designed for APS-C digital SLRs) will cover half-frame and square image sizes, the lens hoods are sometimes too tight. Especially on lenses like the 21mm Limited, which have very tight hoods with a well defined aspect. Since the half-frame image is rotated 90° compared to the shape of the hood opening, it can sometimes create a vignette.
+
+* **_Pentax-M 28mm f2.8:_** Best budget lens. If you just want to get shooting for the least amount of money. No autofocus, aperture priority only, but it's a good slightly wide, normal focal length. If you spring for the Pentax-A series, you'll be able to shoot in all exposure modes including shutter priority and program.
+* **_Pentax-DA 35mm F2.4 AL:_** Next best budget lens. A more typically normal field of view along with autofocus capability. The aperture's not that fast and the build quality is plasticky, but it pairs well with the MZ-3.
+* _**Pentax-FA 31mm f1.8 Limited:**_ Best all-around. Great focal length. Fast aperture. A little pricey but used copies of the older SMC version can be found for around $300. The large grip on the PZ-1p helps to balance the slightly larger lens.
+* _**Pentax-DA 21mm f3.2 Limited:**_ Best snapshot lens. Nice and wide for getting in close. Super compact. Snappy autofocus. A really wonderful option.
+* _**Pentax-FA 77mm f1.8 Limited:**_ Compact telephoto. A wonderful lens for portraits, with a bit of length and a nice big aperture for subject separation. The size feels just right on the PZ-1p.
+* _**Pentax-DA 15mm f4 Limited**_: Compact wide angle. It's hard to find a non-fisheye lens this wide on any other half-frame system.
