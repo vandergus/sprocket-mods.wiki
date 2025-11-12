@@ -31,9 +31,9 @@ The PCB file provided in this repository creates a half-frame film advance but t
 
 # Recommended Lenses
 
-* **_Pentax-M 28mm f2.8:_** Best budget lens. If you just want to get shooting for the least amount of money. No autofocus, aperture priority only, but it's a good slightly wide, normal focal length. If you spring for the Pentax-A series version, you'll be able to shoot in all exposure modes including shutter priority and program.
+* **_Pentax-M 28mm f2.8:_** Best budget lens. If you just want to get shooting for the least amount of money. No autofocus, aperture priority only, but it's a good slightly wide, normal focal length. If you spring for the Pentax-A series, you'll be able to shoot in all exposure modes including shutter priority and program.
 * **_Pentax-DA 35mm F2.4 AL:_** Next best budget lens. A more typically normal field of view along with autofocus capability. The aperture's not that fast and the build quality is plasticky, but it pairs well with the MZ-3.
 * _**Pentax-FA 31mm f1.8 Limited:**_ Best all-around. Great focal length. Fast aperture. A little pricey but used copies of the older SMC version can be found for around $300. It feels slightly unbalanced on the smaller MZ bodies due to its all metal construction, but it's not too bad. See the Pentax-FA 35mm f2 for a lighter weight option.
-* _**Pentax-DA 21mm f3.2:**_ Best snapshot lens. Nice and wide for getting in close. Super compact. Snappy autofocus. A really wonderful option.
+* _**Pentax-DA 21mm f3.2 Limited:**_ Best snapshot lens. Nice and wide for getting in close. Super compact. Snappy autofocus. A really wonderful option.
 * _**Pentax-DA 70mm f2.4 Limited:**_ Super compact telephoto. A tiny lens that still provides quite a bit of reach. Not the fastest aperture but enough to get some background separation for pleasing portraits.
 * _**Pentax-DA 15mm f4 Limited**_: Compact wide angle. It's hard to find a non-fisheye lens this wide on any other half-frame system.
