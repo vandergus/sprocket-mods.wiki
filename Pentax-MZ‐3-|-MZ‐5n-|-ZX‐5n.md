@@ -27,7 +27,7 @@ The PCB file provided in this repository creates a half-frame film advance but t
 
 # Mod instructions
 
-# Using a converted camera
+A step-by-step guide for replacing the sprocket counter PCB can be found on [iFixit](https://www.ifixit.com/Guide/Pentax+ZX-5n+Sprocket+Counter+PCB+Replacement/181996).
 
 # Recommended Lenses
 
