@@ -1,18 +1,25 @@
 # How the mod works
 
-Many auto-advancing cameras use an electro-mechanical sprocket counter to control the film advance. The device consists of two main components, a rotating gear with metal spring fingers or sweepers and a PCB with a circular pattern of contacts. The gear connects to the sprocket in the film chamber of the camera. As film is pulled over the sprocket by the motor advance, the sweepers spin on the small PCB switching the connection from open to closed and vice versa. After a certain number of pulses have been recorded, indicating a complete frame advance, the camera turns off the motor and the cycle is complete.
+Many auto-advancing cameras use an electro-mechanical sprocket counter to control the film advance. The device consists of two main components, a rotating gear with metal spring fingers and a PCB with a circular pattern of contacts. The two pictures below show an example of the sprocket counter from the Pentax PZ-1p. The small black gear is directly connected to the sprocket in the film chamber of the camera. As film is pulled over the sprocket by the motor advance, the black gear spins and turns the larger sweeper gear. The sweepers spin on the PCB switching the connection from open to closed and vice versa. By counting the number of pulses, the camera can regulate the amount of film pulled from the cannister during the automatic advance.
 
-### Example mod
+<img
+  src="https://github.com/vandergus/sprocket-mods/blob/main/assets/images/Pentax%20Z-1%20Sprocket%20Counter%20Annotated.jpg"
+  alt="Viewfinder with mask"
+  width="400"> 
+<img
+  src="https://github.com/vandergus/sprocket-mods/blob/main/assets/images/Pentax%20Z-1%20Sprocket%20Counter%20PCB.jpg"
+  alt="Viewfinder with scribed lines"
+  width="400">   
 
-Here's the mod in action on a Pentax MZ-3. The first two pictures show the entire sprocket counting mechanism along with the isolated contact PCB. Notice the "spokes" on the PCB. When the spring fingers pass over a spoke, they create a connection between the two halves of the contact, grounding a pin on the microcontroller. 
+The mechanism varies from brand to brand and from model to model. Sometimes the pattern of contacts is different, sometimes the PCB spins instead of the metal contacts, but the basic concept is the same. A rotary contact creates a series of pulses that is monitored by the camera's software to measure and control the film advance. 
 
-This plot shows the motor voltage and the contact signal during an exposure cycle. First, the motor is turned on. Next, film start to move and the rotary contact spins. After 8 pulses, the motor is turned off and the film advance is stopped.
+The following plots illustrate what is happening in the electronics during a film advance. The motor voltage is shown in blue while the signal from the sprocket counter is in orange. First, the motor is turned on indicated by an increase in the motor voltage. Next, the film starts to move, spinning the rotary contact. This creates a series of pulses and after 8 pulses, the motor is turned off and the film advance is stopped.
 
 <img src="https://github.com/vandergus/sprocket-mods/blob/main/assets/images/Pentax%20MZ-3%20Full%20Advance%20Oscilloscope%20Data.png"
   alt="Pentax MZ-3 Oscilloscope Data"
   width="800"> 
 
-The modded PCB has three additional spokes, which doubles the rate of the pulses. Since the pulses occur more frequently, the camera will reach 8 pulses sooner and, in this case, stop advancing the film after just 4 sprockets have passed. In other words, it creates a half-frame film advance.
+The modded PCB for the Pentax MZ-3 has three additional spokes, which doubles the rate of the pulses. Since the pulses occur more frequently, the camera will reach 8 pulses sooner and, in this case, stop advancing the film after just 4 sprockets have passed. In other words, it creates a half-frame film advance.
 
 <img src="https://github.com/vandergus/sprocket-mods/blob/main/assets/images/Pentax%20MZ-3%20Half%20Advance%20Oscilloscope%20Data.png"
   alt="Pentax MZ-3 Oscilloscope Data"
@@ -20,7 +27,7 @@ The modded PCB has three additional spokes, which doubles the rate of the pulses
 
 ### Film advance length
 
-When determining the new film advance for a camera, it's important to consider not just the target image size but also the spacing between frames. For full frame, the film advance is often defined as being 8 sprocket holes long. This works out to a 38 mm length of film, which accommodates a 36 mm wide image with 2 mm spacing between frames. A half-frame film advance is 4 sprockets long, or 19 mm. Some cameras use a "true" half-frame image size of 18 mm but have to sacrifice frame spacing. Others use an image size of 17 mm and keep 2 mm in-between (e.g. the Pentax 17). Most of the instructions presented here recommend a 17 mm image size and staying as close as possible to a 2 mm frame spacing, but it's not the only way to do things. 
+When determining the new film advance for a camera, it's important to consider not just the target image size but also the spacing between frames. For full frame, the film advance is defined as being 8 sprocket holes long. This works out to a 38 mm length of film, which accommodates a 36 mm wide image with 2 mm spacing between frames. A half-frame film advance is 4 sprockets long, or 19 mm. Some cameras use a "true" half-frame image size of 18 mm but have to sacrifice frame spacing. Others use an image size of 17 mm and keep 2 mm in-between (e.g. the Pentax 17). Most of the instructions presented here recommend a 17 mm image size and staying as close as possible to a 2 mm frame spacing, but it's not the only way to do things. 
 
 Depending on the specific design of a camera's sprocket counter, and what image size is being created, the choice of film advance can involve some compromise. For example, when converting a Pentax PZ-1p to shoot square format you can't achieve exactly 26 mm for the film advance. But you can get [25.3 mm](https://github.com/vandergus/sprocket-mods/wiki/Pentax-Z%E2%80%901p-%7C-PZ%E2%80%901p#frame-advance-options), which is pretty close. With the Pentax MZ-3, on the other hand, the closest you can get is [28.5 mm](https://github.com/vandergus/sprocket-mods/wiki/Pentax-MZ%E2%80%903-%7C-MZ%E2%80%905n-%7C-ZX%E2%80%905n#frame-advance-options), which leaves a lot of wasted film between frames. 
 
@@ -32,9 +39,9 @@ Depending on the specific design of a camera's sprocket counter, and what image 
   width="400"
   align="right">  
   
-The opening in the film chamber needs to be reduced to expose a smaller area of film. Black PET or mylar sheets work well as a mask because it's opaque, thin, easy to cut and sturdy enough to hang over the opening. If the material is shiny, use a fine grit sand paper to create a matte finish. This will reduce reflections of stray light onto the film.
+The opening in the film chamber needs to be reduced to expose a smaller area of film. Black PET or mylar sheets work well as a mask because the material is opaque, thin, easy to cut and sturdy enough to hang over the opening. If the sheets are shiny, use a fine grit sand paper to create a matte finish. This will reduce reflections of stray light onto the film.
 
-Cut the material to the necessary dimensions and attach with contact cement. Contact cement creates a sturdy bond but it can be removed with a mild solvent if the mask needs to be adjusted or taken out. 7.5 mil thick sheets should sit below the surface of the rails allowing the film to pass over top without interference. Use calipers or a spacer block to ensure the width of the opening is correct. Also check that the new opening is centered in the original frame.
+Cut the material to the necessary dimensions and attach with contact cement. Contact cement creates a sturdy bond but can be removed with a mild solvent if the mask needs to be adjusted or taken out. 7.5 mil thick sheets should sit below the surface of the rails allowing the film to pass over top without interference. Use calipers or a spacer block to ensure the width of the opening is correct. Also check that the new opening is centered in the original frame.
 <br clear="left"/>
 
 ### Viewfinder indications
@@ -56,7 +63,7 @@ The second option is to create markings on the focusing screen indicating the ne
 
 ### Testing the film advance
 
-You can test if the modified film advance is working correctly before shooting a roll of film. Take a dead roll and load it in the camera. Put the camera in bulb mode and fire the shutter. While the mirror is up, use a pen or marker to mark the right and left edges of the frame. Repeat for several frames then rewind and unload the film. Pop the film door early to leave the leader out on the roll. Pull out the film and inspect the markings. They should represent where the exposed images will fall on the film.
+You can test if the modified film advance is working correctly before shooting a live roll of film. Take a dead roll and load it in the camera. Put the camera in bulb mode and fire the shutter. While the mirror is up, use a pen or marker to mark the right and left edges of the frame. Repeat for several frames then rewind and unload the film. Pop the film door early to leave the leader out on the roll. Pull out the film and inspect the markings. They should represent where the exposed images will fall on the film.
 
 <img
   src="https://github.com/vandergus/sprocket-mods/blob/main/assets/images/Frame%20advance%20marking.jpg"
@@ -73,7 +80,7 @@ Fully mechanical cameras use a series of gears connected between the advance lev
 
 Early auto-advancing cameras used similar systems but simply replaced the advance lever with a motor. The motor is still geared directly to the sprocket, which means it won't spin freely if you try to rotate it with your finger. These cameras don't typically use the rotary sprocket counters and aren't eligible for sprocket-mods.
 
-The next generation of cameras, most common in the late 80s and 90s, are where rotary sprocket counters became popular. Many models across all the major brands used similar mechanisms. See the table below for a list of cameras from this era.
+The next generation of cameras, most common in the late 80s and 90s, are when rotary sprocket counters became popular. Many models across all the major brands used similar mechanisms. See the table below for a list of cameras from this era.
 
 Eventually, the latest model film cameras moved away from electro-mechanical sprocket counters in favor of optical counters. They use an IR LED and a sensor in place of the sprocket. As the film travels, they detect the openings in the film base and measure how much has passed by. Cameras from this era won't have any sprockets at all in the film chamber.
 
