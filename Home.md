@@ -25,7 +25,7 @@ The following plots illustrate what is happening in the electronics during a fil
   width="400"
   align="right"> 
 
-The modded PCB for the Pentax MZ-3 has three additional spokes (see right), which doubles the rate of the pulses. Since the pulses occur more frequently, the camera will reach 8 pulses sooner and, in this case, stop advancing the film after just 4 sprockets have passed. In other words, it creates a half-frame film advance.
+This data was collected from a Pentax MZ-3, which has a contact geometry different from the PZ-1p (see right). The stock PCB has three contact spokes, which results in 6 pulses per revolution (a complete film advance requires more than one revolution). The modded PCB for the Pentax MZ-3 has three additional spokes, which doubles the rate of the pulses. Since the pulses occur more frequently, the camera will reach 8 pulses sooner and, in this case, stop advancing the film after just 4 sprockets have passed. In other words, it creates a half-frame film advance.
 <br clear="left"/>
 
 <img src="https://github.com/vandergus/sprocket-mods/blob/main/assets/images/Pentax%20MZ-3%20Half%20Advance%20Oscilloscope%20Data.png"
