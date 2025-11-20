@@ -28,7 +28,17 @@ The PCB files provided in this repository can create a half-frame and a square-f
 
 # Mod instructions
 
-# Using a converted camera
+### Film Advance
+
+A step-by-step guide for replacing the sprocket counter PCB can be found on [iFixit](https://www.ifixit.com/Guide/Pentax+PZ-1p+Sprocket+Counter+PCB+Replacement/200848).
+
+### Film Chamber Mask
+
+Cut two pieces of 7.5 mil mylar sheeting with dimensions of 24.8 mm X 16.0 mm. Make two marks on each side of the frame opening 6.5 mm from the edge. These show where the outside edges of the frame mask should end up. Use contact cement to attach the frame masks to the film chamber. Before the adhesive sets, adjust the frame opening so it is precisely 17 mm wide. Make sure the opening is consistent top to bottom and is centered in the original frame. Clean up any excess adhesive with isopropyl alcohol.
+
+The dimensions of the mask can be adjusted to achieve an 18 mm or 24 mm frame opening depending on the intended format.
+
+### Viewfinder
 
 # Recommended lenses
 
