@@ -1,6 +1,6 @@
 | Manufacturer | Model | PCB Files | Tested | Metering Modes | Focusing Screen | Alt Formats | Difficulty |
 |---|---|:---:|:---:|---|:---:|:---:|:---:|
-| Nikon | F60<br>N60 | No | No | Evaluative<br>Center |  |  |  |
+| Nikon | F60<br>N60 | No | No | Evaluative<br>Center | Removable | Half<br>Square | Medium |
 
 # Camera overview
 
