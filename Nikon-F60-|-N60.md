@@ -4,7 +4,7 @@
 
 # Camera overview
 
-The Nikon N60 is a mid-level model aimed at advanced amateur photographers. It has several auto and scene modes but also gives the user a lot of control over individual settings, which makes it well suited for a half-frame conversion. The N60 has full PASM modes, a built in flash, exposure lock and will even meter properly with more modern G lenses. Unfortunately, it will not be able to autofocus AF-S lenses, which covers most of the digital era Nikkor DX models.
+The Nikon N60 is a pretty basic camera but is well built and has enough controls to put the photographer in charge of the picture making process. Several scene modes, reliable matrix metering and a built in flash make it a good point-and-shoot experience while the choice of full PASM modes, exposure compensation, and exposure lock are there for more intentional shooting. The biggest drawback is that it cannot focus AF-S lenses, only screw drive autofocus lenses. That means more modern DX lenses are only usable with manual focus.
 
 <img
   src="https://github.com/vandergus/sprocket-mods/blob/main/assets/Nikon%20N60/images/Sprocket%20Counter%20Location.jpg"
@@ -14,6 +14,8 @@ The Nikon N60 is a mid-level model aimed at advanced amateur photographers. It h
   src="https://github.com/vandergus/sprocket-mods/blob/main/assets/Nikon%20N60/images/Sprocket%20Counter%20PCB.jpg"
   alt="Sprocket counter PCB"
   width="400"> 
+
+The sprocket counter is located on the top side of the camera. Access involves removing the top cover then unsoldering a few wires so the main PCB can be moved out of the way. Not the most accessible place but the soldering is not difficult either. Fortunately, the focusing screen is removable through the mirror box, so viewfinder modification is quite simple.
 
 # Frame advance options
 
