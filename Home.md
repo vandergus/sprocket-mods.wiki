@@ -104,7 +104,7 @@ The following table lists cameras that meet these criteria. Some conversions hav
 | Canon| EOS 620<br>EOS 650 | No | No | Evaluative<br>Spot | Removable |  |  |
 | Canon| [EOS Rebel<br>EOS 1000](Canon-EOS-Rebel-%7C-EOS-1000) | No | No | Evaluative<br>Center<br>Spot | Fixed | Half | Hard |
 | Minolta | [Maxxum 3000i<br>Dynax 3000i<br>Alpha 3700i](Maxxum-3000i-%7C-Dynax-3000i-%7C-Alpha-3700i) | No | No | Evaluative<br>Center | Removable | Half<br>Square | Medium |
-| Nikon | [N60<br>F60](Nikon-F60-%7C-N60) | No | No | Evaluative<br>Center | Removable | Half<br>Square | Medium |
+| Nikon | [N60<br>F60](Nikon-F60-%7C-N60) | [Yes](../tree/main/assets/Nikon%20N60) | No | Evaluative<br>Center | Removable | Half<br>Square | Medium |
 | Pentax | [MZ-3<br>MZ-5n<br>ZX-5n](Pentax-MZ%E2%80%903-%7C-MZ%E2%80%905n-%7C-ZX%E2%80%905n) | [Yes](../tree/main/assets/Pentax%20MZ-3) | Yes | Evaluative<br>Center<br>Spot | Removable | Half | Easy |
 | Pentax | [MZ-6<br>ZX-L](Pentax-MZ%E2%80%906-%7C-ZX%E2%80%90L) | [Yes](../tree/main/assets/Pentax%20MZ-3) | Yes | Evaluative<br>Spot | Removable | Half | Easy |
 | Pentax | [Z-1p<br>PZ-1p](Pentax-Z%E2%80%901p-%7C-PZ%E2%80%901p) | [Yes](../tree/main/assets/Pentax%20Z-1) | Yes | Evaluative<br>Center<br>Spot | Removable | Half<br>Square | Easy |
