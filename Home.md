@@ -106,7 +106,7 @@ The following table lists cameras that meet these criteria. Some conversions hav
 | Minolta | [Maxxum 3000i<br>Dynax 3000i<br>Alpha 3700i](Maxxum-3000i-%7C-Dynax-3000i-%7C-Alpha-3700i) | No | No | Evaluative<br>Center | Removable | Half<br>Square | Medium |
 | Nikon | [N50<br>F50](Nikon-F60-%7C-N60) | [Yes](../tree/main/assets/Nikon%20N60) | No | Evaluative<br>Center | Removable | Half<br>Square | Medium |
 | Nikon | [N60<br>F60](Nikon-F60-%7C-N60) | [Yes](../tree/main/assets/Nikon%20N60) | No | Evaluative<br>Center | Removable | Half<br>Square | Medium |
-| Nikon | N70<br>F70 | No | No | Evaluative<br>Center | Removable |  |  |
+| Nikon | [N70<br>F70](Nikon-F70-%7C-N70) | No | No | Evaluative<br>Center | Removable |  |  |
 | Nikon | [F100](Nikon-F100) | No | No | Evaluative<br>Center<br>Spot | Removable | | |
 | Pentax | [MZ-3<br>MZ-5n<br>ZX-5n](Pentax-MZ%E2%80%903-%7C-MZ%E2%80%905n-%7C-ZX%E2%80%905n) | [Yes](../tree/main/assets/Pentax%20MZ-3) | Yes | Evaluative<br>Center<br>Spot | Removable | Half | Easy |
 | Pentax | [MZ-6<br>ZX-L](Pentax-MZ%E2%80%906-%7C-ZX%E2%80%90L) | [Yes](../tree/main/assets/Pentax%20MZ-3) | Yes | Evaluative<br>Spot | Removable | Half | Easy |
