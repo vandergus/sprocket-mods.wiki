@@ -1,6 +1,6 @@
 | Manufacturer | Model | PCB Files | Tested | Metering Modes | Focusing Screen | Alt Formats | Difficulty |
 |---|---|:---:|:---:|---|:---:|:---:|:---:|
-| Nikon | F60<br>N60 | [Yes](../tree/main/assets/Nikon%20N60) | No | Evaluative<br>Center | Removable | Half<br>Square | Medium |
+| Nikon | F60<br>N60 | [Yes](../tree/main/assets/Nikon%20N60) | Yes | Evaluative<br>Center | Removable | Half<br>Square | Medium |
 
 # Camera overview
 
@@ -38,3 +38,8 @@ The PCB files provided in this repository can create a half-frame and a square-f
 # Using a converted camera
 
 # Recommended Lenses
+
+The N60 was released alongside Nikon's AF and AF-D lenses and will work most seamlessly with models from that line. AF-S lenses can be manually focused (no AF) and all auto-exposure modes will work normally. DX lenses, designed for cropped sensor digital SLRs, will cover the half-frame image size, but will not be able to autofocus as they are all AF-S lenses. Ai and Ai-S lenses will not be able to use the internal light meter or auto-exposure modes but they can be used in manual mode while the exposure is calculated separately by the user. 
+
+* **_AF Nikkor 28mm f2.8:_** A good, slightly wide, normal focal length for half-frame and well sized for the N60. The lens is quite affordable and easy to find. The main downside is the slow aperture, limiting its use indoors or with low ISO film.
+* **_AF Nikkor 35mm f2:_** Closer to a standard 50mm field of view and with a faster aperture, the 35mm f2 is a great fast normal for half-frame. It is a bit more expensive than the 28mm. 
