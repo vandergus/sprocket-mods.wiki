@@ -37,6 +37,10 @@ The PCB files provided in this repository can create a half-frame and a square-f
 
 # Using a converted camera
 
+For the most part, using a converted N60 is no different than using a stock N60. Film loading is the same and general operation of the camera is unchanged. 
+
+One area of inconvenience is the frame counter. The digits on the LCD will only count up to 39. You can keep shooting beyond that, but the user won't know how many additional frames have been shot or how many are left on the roll. The automatic rewind still works and is typically triggered around frame 75, at which point the film will be completely rewound back inside the canister.
+
 # Recommended Lenses
 
 The N60 was released alongside Nikon's AF and AF-D lenses and will work most seamlessly with models from that line. AF-S lenses can be manually focused (no AF) and all auto-exposure modes will work normally. DX lenses, designed for cropped sensor digital SLRs, will cover the half-frame image size, but will not be able to autofocus as they are all AF-S lenses. Ai and Ai-S lenses will not be able to use the internal light meter or auto-exposure modes but they can be used in manual mode while the exposure is calculated separately by the user. 
