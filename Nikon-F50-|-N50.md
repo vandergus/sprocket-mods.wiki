@@ -7,7 +7,7 @@
 The Nikon N50 is an entry level consumer camera with an unconventional control scheme. The user interface is built around the selectable scene modes but can feel a bit clumsy to more experienced shooters. More traditional PSAM modes can be accessed by setting the camera to "Advanced", and the combination of matrix metering and exposure lock make it simple to achieve the best possible exposure. The biggest drawback is that it cannot focus AF-S lenses, only screw drive autofocus lenses. That means more modern DX lenses are only usable with manual focus.
 
 <img
-  src="https://github.com/vandergus/sprocket-mods/blob/main/assets/Nikon%20N60/images/Sprocket%20Counter%20Location.jpg"
+  src="https://github.com/vandergus/sprocket-mods/blob/main/assets/Nikon%20N50/images/N50%20Sprocket%20Counter%20Location.jpg"
   alt="Sprocket counter location"
   width="400"> 
 <img
