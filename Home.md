@@ -103,7 +103,7 @@ The following table lists cameras that meet these criteria. Some conversions hav
 |---|---|:---:|:---:|---|:---:|:---:|:---:|
 | Canon| EOS 620<br>EOS 650 | No | No | Evaluative<br>Spot | Removable |  |  |
 | Canon| [EOS Rebel<br>EOS 1000](Canon-EOS-Rebel-%7C-EOS-1000) | No | No | Evaluative<br>Center<br>Spot | Fixed | Half | Hard |
-| Minolta | [Maxxum 3000i<br>Dynax 3000i<br>Alpha 3700i](Maxxum-3000i-%7C-Dynax-3000i-%7C-Alpha-3700i) | No | No | Evaluative<br>Center | Removable | Half<br>Square | Medium |
+| Minolta | [Maxxum 3000i<br>Dynax 3000i<br>Alpha 3700i](Minolta-Maxxum-3000i-%7C-Dynax-3000i-%7C-Alpha-3700i) | No | No | Evaluative<br>Center | Removable | Half<br>Square | Medium |
 | Minolta | Maxxum 7xi<br>Dynax 7xi<br>Alpha 7xi | No | No | Evaluative<br>Center | Removable |  |  |
 | Nikon | [N50<br>F50](Nikon-F50-%7C-N50) | [Yes](../tree/main/assets/Nikon%20N60) | Yes | Evaluative<br>Center | Removable | Half<br>Square | Medium |
 | Nikon | [N60<br>F60](Nikon-F60-%7C-N60) | [Yes](../tree/main/assets/Nikon%20N60) | Yes | Evaluative<br>Center | Removable | Half<br>Square | Medium |
