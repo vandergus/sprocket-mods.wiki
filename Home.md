@@ -70,7 +70,7 @@ The second option is to create markings on the focusing screen indicating the ne
 
 ### Testing the film advance
 
-You can test if the modified film advance is working correctly before shooting a live roll of film. Take a dead roll and load it in the camera. Put the camera in bulb mode and fire the shutter. While the mirror is up, use a pen or marker to mark the right and left edges of the frame. Repeat for several frames then rewind and unload the film. Pop the film door early to leave the leader out on the roll. Pull out the film and inspect the markings. They should represent where the exposed images will fall on the film.
+You can test if the modified film advance is working correctly before shooting a live roll of film. Take a dead roll and load it in the camera. Put the camera in bulb mode and fire the shutter. Note that some cameras will have shutter locks or other safeguards in place to prevent the camera from shooting without a lens attached. Consult the user manual for specific instructions on how to disable them. While the mirror is up, use a pen or marker to mark the right and left edges of the frame. Repeat for several frames then rewind and unload the film. Pop the film door early to leave the leader out on the roll. Pull out the film and inspect the markings. They should represent where the exposed images will fall on the film.
 
 <img
   src="https://github.com/vandergus/sprocket-mods/blob/main/assets/images/Frame%20advance%20marking.jpg"
