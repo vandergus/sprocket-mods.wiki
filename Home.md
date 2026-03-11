@@ -104,8 +104,8 @@ The following table lists cameras that meet these criteria. Some conversions hav
 | Canon| EOS 620<br>EOS 650 | No | No | Evaluative<br>Spot | Removable |  |  |
 | Canon| [EOS Rebel<br>EOS 1000](Canon-EOS-Rebel-%7C-EOS-1000) | No | No | Evaluative<br>Center<br>Spot | Fixed | Half | Hard |
 | Minolta | [Maxxum 3000i<br>Dynax 3000i<br>Alpha 3700i](Minolta-Maxxum-3000i-%7C-Dynax-3000i-%7C-Alpha-3700i) | No | No | Evaluative<br>Center | Removable | Half<br>Square | Medium |
-| Minolta | Maxxum 600si<br>Dynax 600si<br>Alpha 507si | No | No | Evaluative<br>Center<br>Spot | | Half<br>Square | |
-| Minolta | [Maxxum 7xi<br>Dynax 7xi<br>Alpha 7xi](Minolta-Maxxum-7xi-%7C-Dynax-7xi-%7C-Alpha-7xi) | No | No | Evaluative<br>Spot | Removable | Half<br>Square |  |
+| Minolta | [Maxxum 600si<br>Dynax 600si<br>Alpha 507si](Minolta-Maxxum-600si-%7C-Dynax-600si-%7C-Alpha-507si) | No | No | Evaluative<br>Center<br>Spot | Removable | Half<br>Square | Medium |
+| Minolta | [Maxxum 7xi<br>Dynax 7xi<br>Alpha 7xi](Minolta-Maxxum-7xi-%7C-Dynax-7xi-%7C-Alpha-7xi) | No | No | Evaluative<br>Spot | Removable | Half<br>Square | Medium |
 | Minolta | Maxxum 9<br>Dynax 9<br>Alpha 9| No | No | Evaluative<br>Center | | Half<br>Square | |
 | Nikon | [N50<br>F50](Nikon-F50-%7C-N50) | [Yes](../tree/main/assets/Nikon%20N60) | Yes | Evaluative<br>Center | Removable | Half<br>Square | Medium |
 | Nikon | [N60<br>F60](Nikon-F60-%7C-N60) | [Yes](../tree/main/assets/Nikon%20N60) | Yes | Evaluative<br>Center | Removable | Half<br>Square | Medium |
